@@ -2,7 +2,7 @@
 
 This repository is an archive for a C# version(SHVDN) of TornadoV. None of this is being updated or maintained. I recommend to use the latest version of Tornado V found here:
 
-[Official Website](https://blueisatlantic-projects.onrender.com/tornadov) | [5MODS website](https://www.gta5-mods.com/scripts/tornadov-blueisatlantic)
+[Official Website](https://blueisatlantic.dev/) | [5MODS website](https://www.gta5-mods.com/scripts/tornadov-blueisatlantic)
 
 (LATEST VERSION'S SOURCE CODE IS CLOSED)
 
